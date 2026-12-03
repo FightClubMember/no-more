@@ -1,10 +1,13 @@
 __pycache__/
 *.pyc
+*.pyo
 *.tmp
 .env
 qr/
 sessions/
+fresh_store.json
 golddrop_seen.json
 golddrop_rewards.txt
 golddrop_won_numbers.txt
+fresh_otp_telegram_bot_legacy_backup.py
 nomore/

@@ -7,7 +7,11 @@ services:
     plan: free
     autoDeploy: true
     envVars:
+      - key: PYTHON_VERSION
+        value: 3.11.9
       - key: BOT_TOKEN
         sync: false
       - key: ADMIN_ID
+        value: "7837935671"
+      - key: DATABASE_URL
         sync: false
